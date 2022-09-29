@@ -9,10 +9,12 @@ Sprint 1
 
 
 #2 Compute mortgage estimate
+
 -figure out what info we need to collect to compute mortgage
 -design algorithm to compute the mortgage
 
 
 #3 Create frontend controls
+
 -use python templating engine to create front-end interactions
 -present data to user in usable manner.
