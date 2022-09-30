@@ -4,7 +4,7 @@
 
 -implement mortgage calculation algorithm
 
-#MUZZAHID
+#MUZAHID
 
 -read/look/browse housing listings
                                                            
