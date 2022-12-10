@@ -8,11 +8,11 @@
 
 #MUZAHID
 
--implement a renting option
+- implement a renting option
                                                            
--implement a selling option
+- implement a selling option
 
--implement the media and images feature
+- implement the media and images feature
 
 #YOUSIF
 
@@ -22,7 +22,7 @@
 
 #AFRIN
 
--Users authentication 
+- Users authentication 
 
 - users sign up
 
