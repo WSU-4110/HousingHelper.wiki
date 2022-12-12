@@ -1,0 +1,4 @@
+- Meeting 1: Sept 27 from 4:30 to 5:30: assigned task to every individual. Most basic CRUD functionality
+- Meeting 2: Sept 30 from 4:30 to 5:30: design how were going to implement the CRUD functionity
+- Meeting 3: Oct 4 from 4:30 to 5:30: decided whether or not we like the implimentation
+- Meeting 4: Oct 6 from 4:30 to 5:30: finalize it for the presentation
