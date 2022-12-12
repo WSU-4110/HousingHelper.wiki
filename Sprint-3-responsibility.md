@@ -1,7 +1,7 @@
 #SYED
 
 - fixed mortgage calculation algorithm
-- agents users
+- see all users
 
 #MUZAHID
                                                    
