@@ -1,5 +1,0 @@
-- Meeting 1: Oct 11 from 4:30 to 5:30
-- Meeting 2: Oct 18 from 4:30 to 5:30
-- Meeting 3: Oct 25 from 4:30 to 5:30
-- Meeting 4: Nov 8 from 4:30 to 5:30
-- Meeting 4: Nov 22 from 4:30 to 5:30

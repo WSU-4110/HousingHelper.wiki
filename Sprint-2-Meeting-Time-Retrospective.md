@@ -1,0 +1,5 @@
+- Meeting 1: Oct 11 from 4:30 to 5:30: assigned 5 main responsible, search, filters, additional options, media capabilities, and users authentication
+- Meeting 2: Oct 18 from 4:30 to 5:30: planned out functionality 
+- Meeting 3: Oct 25 from 4:30 to 5:30: discuss implementations and bugs
+- Meeting 4: Nov 8 from 4:30 to 5:30: help resolve bugs and finalize functionality
+- Meeting 4: Nov 22 from 4:30 to 5:30: get ready for the presentation 
