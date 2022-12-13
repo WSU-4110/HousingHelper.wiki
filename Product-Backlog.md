@@ -1,5 +1,5 @@
-| Sprint 1 | Users Story | Proitty |
-| ------------- | ------------- | 
+| Sprint 1 | Users Story | Priority |
+| ------------- | ------------- | ------------- | 
 |Create Listing  | Content Cell  | Content Cell  |
 |Create Listing  | Content Cell  | Content Cell  |
 |Create Listing  | Content Cell  | Content Cell  |
