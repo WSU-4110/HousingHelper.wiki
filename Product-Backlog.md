@@ -14,3 +14,20 @@
 |User-viewed House Filtering  | Search house in the listing  | 1  |
 | Search Houses |  Allows the option to update and add to the house listing  | 1  |
 |House Specification | pressing an individual house listing pulls information from the database and opens a pop-up with more specifications | 1  |
+
+
+--------------
+| Sprint 2 | Users Story | Priority |
+| ------------- | ------------- | ------------- | 
+|User-viewed House Filtering  | Search house in the listing  | 1  |
+|User-viewed House Filtering  | Search house in the listing  | 1  |
+|User-viewed House Filtering  | Search house in the listing  | 1  |
+|User-viewed House Filtering  | Search house in the listing  | 1  |
+
+
+
+
+
+
+
+
