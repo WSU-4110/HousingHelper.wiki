@@ -9,6 +9,7 @@
 
 --------------
 | Sprint 2 | Users Story | Priority |
+| ------------- | ------------- | ------------- | 
 |House Filtering  | The user's data will be sent to the backend and used to filter housing lists  | 1  |
 |User-viewed House Filtering  | Search house in the listing  | 1  |
 | Search Houses |  Allows the option to update and add to the house listing  | 1  |
